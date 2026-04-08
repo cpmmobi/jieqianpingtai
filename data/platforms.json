@@ -1,0 +1,206 @@
+[
+  {
+    "id": "anxinhua",
+    "name": "安薪花",
+    "slug": "anxinhua",
+    "logo": "/logos/anxinhua.png",
+    "description": "正规持牌金融机构，审批快，额度高。",
+    "tags": [
+      "持牌机构",
+      "上征信",
+      "纯线上"
+    ],
+    "max_amount": "20万",
+    "interest_rate": "7.2%",
+    "speed": "最快5分钟",
+    "apply_url": "https://axh.xlkjqd.com/ystg/html/shuzimofangcpa.html?channelSign=Y9571zOaZuNyJ819kNU73Iq2C1le9Anpo7AS8qOclC",
+    "term": "3-12个月",
+    "interest_type": "单利",
+    "payment_method": "等额本息",
+    "requirements": "22-55周岁，非学生，信用良好",
+    "details": {
+      "company": "持牌金融机构",
+      "features": [
+        "纯信用无抵押",
+        "系统自动审批",
+        "支持随借随还"
+      ],
+      "process": [
+        "填写手机号",
+        "补充身份信息",
+        "获取授信额度",
+        "绑定银行卡提现"
+      ]
+    }
+  },
+  {
+    "id": "jieqianbao",
+    "name": "借钱宝",
+    "slug": "jieqianbao",
+    "logo": "/logos/jieqianbao.png",
+    "description": "正规持牌金融机构，审批快，额度高。",
+    "tags": [
+      "持牌机构",
+      "上征信",
+      "纯线上"
+    ],
+    "max_amount": "20万",
+    "interest_rate": "7.2%",
+    "speed": "最快5分钟",
+    "apply_url": "https://jqb.wzyzdkgs.com/eros-puyu/promoteChannel/?uid=0efabf4004de488f86467307132064df&oid=e64f3214420d4e2fa955c101c3884d73&theme=theme_2408_02&timestamp=1775650533242",
+    "term": "3-12个月",
+    "interest_type": "单利",
+    "payment_method": "等额本息",
+    "requirements": "22-55周岁，非学生，信用良好",
+    "details": {
+      "company": "持牌金融机构",
+      "features": [
+        "纯信用无抵押",
+        "系统自动审批",
+        "支持随借随还"
+      ],
+      "process": [
+        "填写手机号",
+        "补充身份信息",
+        "获取授信额度",
+        "绑定银行卡提现"
+      ]
+    }
+  },
+  {
+    "id": "weiqianbao",
+    "name": "薇钱包",
+    "slug": "weiqianbao",
+    "logo": "/logos/weiqianbao.webp",
+    "description": "正规持牌金融机构，审批快，额度高。",
+    "tags": [
+      "持牌机构",
+      "上征信",
+      "纯线上"
+    ],
+    "max_amount": "20万",
+    "interest_rate": "10.8%",
+    "speed": "最快5分钟",
+    "apply_url": "https://wqbweb.veredloanweb.com/#/?channelCode=jsx",
+    "term": "3-12个月",
+    "interest_type": "单利",
+    "payment_method": "等额本息",
+    "requirements": "22-55周岁，非学生，信用良好",
+    "details": {
+      "company": "持牌金融机构",
+      "features": [
+        "纯信用无抵押",
+        "系统自动审批",
+        "支持随借随还"
+      ],
+      "process": [
+        "填写手机号",
+        "补充身份信息",
+        "获取授信额度",
+        "绑定银行卡提现"
+      ]
+    }
+  },
+  {
+    "id": "yuedaibao",
+    "name": "悦贷宝",
+    "slug": "yuedaibao",
+    "logo": "/logos/yuedaibao.webp",
+    "description": "正规持牌金融机构，审批快，额度高。",
+    "tags": [
+      "持牌机构",
+      "上征信",
+      "纯线上"
+    ],
+    "max_amount": "20万",
+    "interest_rate": "7.2%",
+    "speed": "最快5分钟",
+    "apply_url": "https://ydbh5.jkdk.top/#/?channelCode=kx2",
+    "term": "3-12个月",
+    "interest_type": "单利",
+    "payment_method": "等额本息",
+    "requirements": "22-55周岁，非学生，信用良好",
+    "details": {
+      "company": "持牌金融机构",
+      "features": [
+        "纯信用无抵押",
+        "系统自动审批",
+        "支持随借随还"
+      ],
+      "process": [
+        "填写手机号",
+        "补充身份信息",
+        "获取授信额度",
+        "绑定银行卡提现"
+      ]
+    }
+  },
+  {
+    "id": "jikeyouqian",
+    "name": "吉客有钱",
+    "slug": "jikeyouqian",
+    "logo": "/logos/jikeyouqian.ico",
+    "description": "正规持牌金融机构，审批快，额度高。",
+    "tags": [
+      "持牌机构",
+      "上征信",
+      "纯线上"
+    ],
+    "max_amount": "20万",
+    "interest_rate": "7.2%",
+    "speed": "最快5分钟",
+    "apply_url": "https://fin.lvxtech.com/mis-h5/flow_a2/index?putSource=JFHY&brand=JKYQ",
+    "term": "3-12个月",
+    "interest_type": "单利",
+    "payment_method": "等额本息",
+    "requirements": "22-55周岁，非学生，信用良好",
+    "details": {
+      "company": "持牌金融机构",
+      "features": [
+        "纯信用无抵押",
+        "系统自动审批",
+        "支持随借随还"
+      ],
+      "process": [
+        "填写手机号",
+        "补充身份信息",
+        "获取授信额度",
+        "绑定银行卡提现"
+      ]
+    }
+  },
+  {
+    "id": "yingdianfenqi",
+    "name": "盈点分期",
+    "slug": "yingdianfenqi",
+    "logo": "/logos/yingdianfenqi.png",
+    "description": "正规持牌金融机构，审批快，额度高。",
+    "tags": [
+      "持牌机构",
+      "上征信",
+      "纯线上"
+    ],
+    "max_amount": "20万",
+    "interest_rate": "24%",
+    "speed": "最快5分钟",
+    "apply_url": "https://ydfq.xshlwxd.com/register/file/whole-process-special-drop-loan-info-one/index.html?channelSign=Mikocf#/register",
+    "term": "3-12个月",
+    "interest_type": "单利",
+    "payment_method": "等额本息",
+    "requirements": "22-55周岁，非学生，信用良好",
+    "details": {
+      "company": "持牌金融机构",
+      "features": [
+        "纯信用无抵押",
+        "系统自动审批",
+        "支持随借随还"
+      ],
+      "process": [
+        "填写手机号",
+        "补充身份信息",
+        "获取授信额度",
+        "绑定银行卡提现"
+      ]
+    }
+  }
+]
